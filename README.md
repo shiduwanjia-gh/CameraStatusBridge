@@ -1,16 +1,14 @@
-### 项目维护中，可能不可用
 # CameraStatusBridge
 
 检测摄像头是否被占用，并在屏幕右上角显示红色圆点提示。提供两种方案：
 
-- **方案1 · 独立监控**：直接调用 Windows Media Foundation，不依赖 ClassIsland。
-- **方案2 · ClassIsland 桥接**：通过 ClassIsland IPC 读取摄像头状态。`CameraStatusBridge.cipx` 已合并原插件，单独安装即可，无需再装原插件。
+直接调用 Windows Media Foundation 进行检测
+
 
 ## 目录结构
 
 - `standalone/` — 方案1：CLI、GUI、托盘程序
-- `bridge/` — 方案2：插件、IPC 契约、Probe、GUI、托盘程序
-- `shared/TrayUi.cs` — 两个托盘程序共用的红点、编辑覆盖层、开机自启等代码
+- `shared/TrayUi.cs` — 托盘程序共用的红点、编辑覆盖层、开机自启等代码
 
 ## 托盘菜单
 
