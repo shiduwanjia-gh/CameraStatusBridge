@@ -1,6 +1,6 @@
 # CameraStatusBridge
 
-检测摄像头是否被占用，并在屏幕右上角显示红色圆点提示。提供两种方案：
+检测摄像头是否被占用，并在屏幕右上角显示红色圆点提示。
 
 直接调用 Windows Media Foundation 进行检测
 
